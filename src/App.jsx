@@ -9,7 +9,6 @@ import Skills from './sections/Skills'
 import Education from './sections/Education'
 import Certifications from './sections/Certifications'
 import Contact from './sections/Contact'
-import Footer from './sections/Footer'
 
 export default function App() {
   return (
@@ -25,7 +24,6 @@ export default function App() {
         <Certifications />
         <Contact />
       </main>
-      <Footer />
       <FloatingWidget />
       <BackToTop />
     </div>
