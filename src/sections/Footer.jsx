@@ -1,5 +1,4 @@
-import { motion } from 'framer-motion'
-import { Mail, Heart } from 'lucide-react'
+import { Mail } from 'lucide-react'
 import { useLang } from '../i18n/LangContext'
 import { personalInfo } from '../data/portfolio'
 
@@ -16,7 +15,7 @@ const Gh = () => (
 )
 
 export default function Footer() {
-  const { lang, t } = useLang()
+  const { t } = useLang()
   const f = t.footer
   const nav = t.nav
   const sectionIds = ['home','about','experience','projects','skills','contact']
@@ -27,7 +26,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 lg:px-12 py-14">
         <div className="grid md:grid-cols-3 gap-10 mb-10">
           <div>
-            <p className="font-serif text-2xl font-bold mb-3">M. Mefteh</p>
+            <p className="font-serif text-2xl font-bold mb-3">Marwa Mefteh</p>
             <p className="text-[#AAB6A5] text-sm leading-relaxed">{f.tagline}</p>
           </div>
           <div>

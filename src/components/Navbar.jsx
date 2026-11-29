@@ -47,7 +47,7 @@ export default function Navbar() {
           {/* Logo */}
           <button onClick={() => scrollTo('home')}
             className="font-serif text-xl font-semibold text-[#183B2E] hover:text-[#345747] transition-colors tracking-tight flex-shrink-0">
-            M. Mefteh
+            Marwa Mefteh
           </button>
 
           {/* Desktop nav links */}

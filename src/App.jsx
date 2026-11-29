@@ -23,7 +23,7 @@ export default function App() {
         <Skills />
         <Education />
         <Certifications />
-        {/* <Contact /> */}
+        <Contact />
       </main>
       <Footer />
       <FloatingWidget />
