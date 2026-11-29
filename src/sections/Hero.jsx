@@ -111,7 +111,7 @@ export default function Hero() {
               </motion.button>
               <motion.a
                 whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}
-                href={personalInfo.cv} download="Marwa_Mefteh_CV.pdf"
+                href={personalInfo.cv} download="CV_Marwa_Mefteh.pdf"
                 className="flex items-center gap-2 px-6 py-2.5 border-2 border-[#183B2E] text-[#183B2E] text-sm font-semibold rounded-full hover:bg-[#183B2E] hover:text-[#F5F1EB] transition-all">
                 <Download size={13}/>{h.downloadCV}
               </motion.a>

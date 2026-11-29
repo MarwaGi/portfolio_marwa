@@ -6,7 +6,7 @@ export const personalInfo = {
   phone: '+216 26 063 702',
   linkedin: 'https://www.linkedin.com/in/marwa-mefteh-28a481295',
   github: 'https://github.com/MarwaGi',
-  cv: '/Marwa_CV_DPC.pdf',
+  cv: '/CV_Marwa_Mefteh.pdf',
   availability: 'Open to Internship Opportunities',
   bio: 'Passionate about building intelligent software solutions and transforming data into meaningful insights. I enjoy combining software engineering, data analytics and emerging technologies to solve real-world problems.',
   interests: [

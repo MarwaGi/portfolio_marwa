@@ -90,7 +90,7 @@ export default function Navbar() {
               ))}
             </div>
 
-            <a href={personalInfo.cv} download="Marwa_Mefteh_CV.pdf"
+            <a href={personalInfo.cv} download="CV_Marwa_Mefteh.pdf"
               className="flex items-center gap-1.5 px-4 py-2 bg-[#183B2E] text-[#F5F1EB] text-xs font-semibold rounded-full hover:bg-[#345747] transition-colors">
               <Download size={12} />
               {nav.cv}
@@ -135,7 +135,7 @@ export default function Navbar() {
                   </button>
                 ))}
               </div>
-              <a href={personalInfo.cv} download="Marwa_Mefteh_CV.pdf"
+              <a href={personalInfo.cv} download="CV_Marwa_Mefteh.pdf"
                 className="flex items-center justify-center gap-2 mx-4 mt-1 py-3 bg-[#183B2E] text-[#F5F1EB] text-sm font-semibold rounded-xl">
                 <Download size={14} /> {nav.cv}
               </a>

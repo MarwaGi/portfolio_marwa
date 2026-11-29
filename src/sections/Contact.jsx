@@ -102,7 +102,7 @@ export default function Contact() {
               </a>
               <span className="text-[#F5F1EB]/20">·</span>
               <motion.a
-                href={personalInfo.cv} download="Marwa_Mefteh_CV.pdf"
+                href={personalInfo.cv} download="CV_Marwa_Mefteh.pdf"
                 whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}
                 className="flex items-center gap-1.5 px-4 py-1.5 bg-[#F5F1EB] text-[#183B2E] text-xs font-bold rounded-full hover:bg-[#D9D0C5] transition-colors">
                 <Download size={12} /> CV
