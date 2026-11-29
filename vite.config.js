@@ -7,5 +7,6 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: '/marwa-portfolio/',
+  // base: '/' for Vercel — use '/marwa-portfolio/' only for GitHub Pages
+  base: '/',
 })

@@ -174,7 +174,7 @@ export default function Hero() {
                   height: 'clamp(315px, 36vw, 440px)',
                   boxShadow: '0 32px 80px #183B2E22, 0 8px 24px #183B2E12',
                 }}>
-                <img src="/marwa-portfolio/images/marwa.png" alt="Marwa Mefteh"
+                <img src="/images/marwa.png" alt="Marwa Mefteh"
                   className="w-full h-full object-cover object-top" loading="eager"/>
                 <div className="absolute inset-0"
                   style={{ background: 'linear-gradient(to top, #183B2E18 0%, transparent 55%)' }}/>
