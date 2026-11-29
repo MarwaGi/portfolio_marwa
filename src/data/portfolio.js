@@ -2,7 +2,7 @@ export const personalInfo = {
   name: 'Marwa Mefteh',
   title: 'Software Engineering Student',
   location: 'Sfax, Tunisia',
-  email: 'marwa.mefteh@outlook.com',
+  email: 'meftehmarwa05@gmail.com',
   phone: '+216 26 063 702',
   linkedin: 'https://www.linkedin.com/in/marwa-mefteh-28a481295',
   github: 'https://github.com/MarwaGi',
