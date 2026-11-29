@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest:    #183B2E;
+  --color-green-sec: #345747;
+  --color-sage:      #AAB6A5;
+  --color-ivory:     #F5F1EB;
+  --color-beige:     #D9D0C5;
+  --color-charcoal:  #242824;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans:  'Inter', system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #F5F1EB;
+  color: #242824;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection { background: #183B2E; color: #F5F1EB; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #F5F1EB; }
+::-webkit-scrollbar-thumb { background: #345747; border-radius: 3px; }
+
+.font-serif { font-family: 'Playfair Display', Georgia, serif; }
+
+.section-padding { padding-top: 6rem; padding-bottom: 6rem; }
+@media (max-width: 768px) { .section-padding { padding-top: 4rem; padding-bottom: 4rem; } }
+
+/* smooth colour transition on FloatingWidget */
+.widget-accent { transition: color 0.5s ease, background-color 0.5s ease, border-color 0.5s ease; }
